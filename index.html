@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Pramod Supermarket — a modern responsive supermarket storefront demo for Latur." />
+  <title>Pramod Supermarket | Latur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement">
+    <span>Fresh essentials • Everyday value • Local shopping in Latur</span>
+    <a href="#contact">Visit us at Nandi Stop →</a>
+  </div>
+
+  <header class="header" id="top">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Pramod Supermarket home">
+        <img src="assets/logo.png" alt="Pramod Supermarket logo" />
+        <div>
+          <strong>Pramod Supermarket</strong>
+          <small>Nandi Stop, Latur</small>
+        </div>
+      </a>
+      <button class="mobile-toggle" aria-label="Open menu">☰</button>
+      <nav class="nav-links">
+        <a class="active" href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchBtn" aria-label="Search">⌕</button>
+        <button class="icon-btn" id="cartBtn" aria-label="Shopping cart">🛒<span id="cartCount">0</span></button>
+      </div>
+    </div>
+    <div class="search-bar-wrap" id="searchWrap">
+      <div class="container">
+        <input id="searchInput" type="search" placeholder="Search vegetables, snacks, beverages..." />
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">YOUR LOCAL EVERYDAY STORE</span>
+          <h1>Everything you need,<br><em>closer to home.</em></h1>
+          <p>Explore groceries, fresh produce, snacks, beverages and daily essentials in a clean, simple shopping experience inspired by Pramod Supermarket, Latur.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#products">Shop products</a>
+            <a class="btn btn-light" href="#about">Know our store</a>
+          </div>
+          <div class="hero-stats">
+            <div><b>Daily</b><span>essential products</span></div>
+            <div><b>Local</b><span>Latur shopping</span></div>
+            <div><b>Easy</b><span>pickup & delivery info</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-photo">
+            <img src="assets/storefront.jpg" alt="Pramod Supermarket storefront" />
+          </div>
+          <div class="floating-card">
+            <span>OPEN DAILY</span>
+            <strong>8:00 AM — 9:00 PM</strong>
+            <small>Nandi Stop, Latur</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-strip">
+      <div class="container quick-grid">
+        <div><span>🚚</span><div><b>Home delivery</b><small>Local delivery service</small></div></div>
+        <div><span>🥬</span><div><b>Fresh essentials</b><small>Produce & daily needs</small></div></div>
+        <div><span>💳</span><div><b>Easy payments</b><small>Cards, UPI & more</small></div></div>
+        <div><span>📍</span><div><b>Easy to find</b><small>Nandi Stop, Latur</small></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">SHOP BY DEPARTMENT</span><h2>Pick a category</h2></div>
+          <a href="#products" class="text-link">View all products →</a>
+        </div>
+        <div class="category-grid">
+          <button class="category-card" data-category="Fresh Produce">
+            <img src="assets/cat-fruits.jpg" alt="Fresh fruits and vegetables" />
+            <span>Fresh Produce</span><small>Fruits & vegetables</small>
+          </button>
+          <button class="category-card" data-category="Staples">
+            <img src="assets/cat-staples.jpg" alt="Rice flour and dal" />
+            <span>Staples</span><small>Rice, flour & dal</small>
+          </button>
+          <button class="category-card" data-category="Snacks">
+            <img src="assets/cat-snacks.jpg" alt="Snacks and biscuits" />
+            <span>Snacks</span><small>Biscuits & munchies</small>
+          </button>
+          <button class="category-card" data-category="Dairy">
+            <img src="assets/cat-dairy.jpg" alt="Dairy products" />
+            <span>Dairy & Chilled</span><small>Ice cream & dairy</small>
+          </button>
+          <button class="category-card" data-category="Instant">
+            <img src="assets/cat-instant.jpg" alt="Instant food" />
+            <span>Instant Foods</span><small>Quick meal options</small>
+          </button>
+          <button class="category-card" data-category="Beverages">
+            <img src="assets/cat-beverages.jpg" alt="Beverages" />
+            <span>Beverages</span><small>Cold drinks & juices</small>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo-section">
+      <div class="container promo-grid">
+        <div class="promo-copy">
+          <span class="eyebrow">A LITTLE MORE THAN A GROCERY RUN</span>
+          <h2>A familiar local store, redesigned for a modern web experience.</h2>
+          <p>This portfolio-ready front-end turns the original multi-page concept into one responsive shopping interface with search, filters, cart interactions, product cards and a simple order flow.</p>
+          <a class="btn btn-dark" href="#about">Explore the experience</a>
+        </div>
+        <div class="mosaic">
+          <img src="assets/aisle-groceries.jpg" alt="Grocery aisle" />
+          <img src="assets/aisle-homecare.jpg" alt="Daily essentials aisle" />
+          <img src="assets/aisle-chocolates.jpg" alt="Chocolate section" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">FEATURED CATALOG</span><h2>Popular everyday picks</h2></div>
+          <div class="filter-row">
+            <button class="filter active" data-filter="All">All</button>
+            <button class="filter" data-filter="Fresh Produce">Fresh</button>
+            <button class="filter" data-filter="Staples">Staples</button>
+            <button class="filter" data-filter="Snacks">Snacks</button>
+            <button class="filter" data-filter="Beverages">Drinks</button>
+          </div>
+        </div>
+        <p class="demo-note">Demo catalog for the portfolio project — prices shown are illustrative, not an official online price list.</p>
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <section class="story section" id="about">
+      <div class="container story-grid">
+        <div class="story-image"><img src="assets/storefront.jpg" alt="Pramod Supermarket at Nandi Stop, Latur" /></div>
+        <div class="story-copy">
+          <span class="eyebrow">ABOUT THE STORE</span>
+          <h2>Built around everyday shopping.</h2>
+          <p>Pramod Supermarket is a local grocery destination in the Nandi Stop / Deshpande Colony area of Latur. Public listings describe the store as a supermarket serving daily-use groceries, snacks and other essentials, with home delivery available.</p>
+          <div class="info-list">
+            <div><b>📍 Location</b><span>Nandi Stop, Deshpande Colony, Latur — 413531</span></div>
+            <div><b>🕐 Hours</b><span>Daily, approximately 8:00 AM — 9:00 PM</span></div>
+            <div><b>📞 Phone</b><span>+91 90222 64024</span></div>
+          </div>
+          <a class="btn btn-primary" href="tel:+919022264024">Call the store</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews section" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">CUSTOMER VOICE</span><h2>What shoppers say</h2></div>
+          <div class="rating"><strong>4.3/5</strong><span>Based on public listing ratings</span></div>
+        </div>
+        <div class="review-grid">
+          <article class="review"><div class="stars">★★★★★</div><p>“Great place for day-to-day products, groceries, snacks and goods.”</p><strong>Public customer feedback</strong></article>
+          <article class="review"><div class="stars">★★★★★</div><p>“Staff is cooperative, polite and helpful.”</p><strong>Public customer feedback</strong></article>
+          <article class="review"><div class="stars">★★★★☆</div><p>“Variety of items is good and the store is well maintained.”</p><strong>Public customer feedback</strong></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow">STORE GALLERY</span><h2>Inside Pramod Supermarket</h2></div></div>
+        <div class="gallery-grid">
+          <img src="assets/aisle-fresh.jpg" alt="Fresh aisle" />
+          <img src="assets/aisle-groceries.jpg" alt="Grocery aisle" />
+          <img src="assets/aisle-daily-needs.jpg" alt="Daily needs aisle" />
+          <img src="assets/aisle-chocolates.jpg" alt="Chocolate aisle" />
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <span class="eyebrow">COME SAY HELLO</span>
+          <h2>Visit the store or send an enquiry.</h2>
+          <p>Use the details below for the portfolio demo. The order form is front-end only and does not process real payments.</p>
+          <div class="contact-cards">
+            <a href="https://www.google.com/maps/search/?api=1&query=Pramod+Supermarket+Nandi+Stop+Latur" target="_blank"><span>📍</span><div><b>Find us</b><small>Nandi Stop, Deshpande Colony, Latur</small></div></a>
+            <a href="tel:+919022264024"><span>📞</span><div><b>Call</b><small>+91 90222 64024</small></div></a>
+            <div><span>🕐</span><div><b>Store hours</b><small>Daily · 8:00 AM — 9:00 PM</small></div></div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <h3>Quick enquiry</h3>
+          <label>Name<input required name="name" placeholder="Your name" /></label>
+          <label>Phone<input required name="phone" placeholder="Your phone number" /></label>
+          <label>Message<textarea required name="message" placeholder="How can we help?"></textarea></label>
+          <button class="btn btn-primary" type="submit">Send enquiry</button>
+          <p class="form-message" id="contactMessage"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="brand footer-brand"><img src="assets/logo.png" alt="" /><div><strong>Pramod Supermarket</strong><small>Latur, Maharashtra</small></div></div>
+      <div><b>Explore</b><a href="#categories">Categories</a><a href="#products">Products</a><a href="#about">About</a></div>
+      <div><b>Contact</b><a href="tel:+919022264024">+91 90222 64024</a><a href="#contact">Enquiry</a></div>
+      <div><b>Project</b><span>Responsive front-end demo</span><span>HTML • CSS • JavaScript</span></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Pramod Supermarket — portfolio project</span><a href="#top">Back to top ↑</a></div>
+  </footer>
+
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-head"><h3>Your cart</h3><button id="closeCart">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-foot"><div><span>Subtotal</span><strong id="cartTotal">₹0</strong></div><button class="btn btn-primary" id="checkoutBtn">Proceed to order</button></div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <div class="modal" id="orderModal">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModal">×</button>
+      <span class="eyebrow">DEMO ORDER</span><h3>Send your order request</h3>
+      <p>This is a front-end portfolio interaction. No real payment is collected.</p>
+      <form id="orderForm">
+        <label>Name<input required name="name" placeholder="Your name" /></label>
+        <label>Phone<input required name="phone" placeholder="Your phone number" /></label>
+        <label>Delivery address<textarea required name="address" placeholder="Your address"></textarea></label>
+        <button class="btn btn-primary" type="submit">Place demo order</button>
+      </form>
+      <p class="form-message" id="orderMessage"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
